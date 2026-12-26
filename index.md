@@ -6,6 +6,7 @@ title: Lifetimes saved
 <section class="hero">
   <h1>Fixing civilisation,<br><span class="accent">one small problem at a time.</span></h1>
   <p class="lede">One number — <strong>lifetimes wasted</strong> — for the small everyday problems on our screens. A button that does nothing. A form that wipes what you typed. Ten seconds each, a few billion people, and it adds up to human lifetimes. Each one is easy to fix.</p>
+  <p class="mission">My job application to Anthropic: fixing the UI/UX of civilisation, measured in lifetimes saved. <span>(Inspired by the principles of effective altruism — without over-optimisation, and without paperclip-maximiser utilitarianism.)</span></p>
 </section>
 
 {% assign total_lo = 0 %}

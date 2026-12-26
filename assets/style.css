@@ -334,3 +334,7 @@ table.data thead .mid { color: var(--pink); }
 .quirk-card:hover { border-color: var(--purple); }
 .quirk-num, .quirk-tag { color: var(--purple); }
 @media (prefers-color-scheme: dark) { .quirk-num, .quirk-tag { color: #b79be0; } }
+
+/* Mission line under the hero */
+.hero .mission { font-weight: 600; max-width: 62ch; margin-top: 1rem; }
+.hero .mission span { display: block; font-weight: 400; color: var(--muted); font-size: .92rem; margin-top: .25rem; }

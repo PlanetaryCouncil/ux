@@ -12,7 +12,7 @@ Open Settings → Usage: **"17% of your weekly limit used."** A tidy bar, a brea
 Look below the dialog, at the banner above the reply box: **"You've used 57% of your weekly
 limit"**, with a *Get more usage* button beside it.
 
-![Claude's Usage settings showing "17% of your weekly limit used", above a chat banner reading "You've used 57% of your weekly limit"](/images/quirks/005-claude-usage-17-vs-57.png)
+![Claude's Usage settings showing "17% of your weekly limit used", above a chat banner reading "You've used 57% of your weekly limit"](/images/quirks/005-claude-usage-17-vs-57.webp)
 
 Both numbers are on screen together, and both claim to be the same number.
 
