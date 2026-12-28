@@ -44,7 +44,7 @@ title: Lifetimes saved
   numbers.</p>
 </section>
 
-{% assign PLATFORMS = "Google,Apple,Microsoft,Meta,Anthropic,GitHub,Web,Linux,Apps,Government" | split: "," %}
+{% assign PLATFORMS = "Google,Apple,Microsoft,Meta,Anthropic,OpenAI,GitHub,Web,Linux,Apps,Government" | split: "," %}
 <div class="filter-bar" aria-label="Filter cases by platform">
   <button class="pill active" data-filter="all">All <span>{{ site.cases | size }}</span></button>
   {% for p in PLATFORMS %}
@@ -56,6 +56,9 @@ title: Lifetimes saved
 
 <div class="case-list">
   {% assign sorted = site.cases | sort: "number" %}
+  {% assign pinned = sorted | where: "pinned", true | reverse %}
+  {% assign unpinned = sorted | where_exp: "c", "c.pinned != true" %}
+  {% assign sorted = pinned | concat: unpinned %}
   {% for c in sorted %}
   <a class="case-card" href="{{ c.url | relative_url }}" data-platforms="{{ c.platforms | join: ' ' }}">
     <div class="row">
@@ -77,6 +80,9 @@ title: Lifetimes saved
   <p class="section-lede">Contradictions and small absurdities that don't warrant lifetime math — a page that says open <em>and</em> closed, a platform that can't agree with itself. No napkins here, just field notes. This is the backlog, built in public.</p>
   <div class="case-list">
     {% assign qsorted = site.quirks | sort: "number" %}
+    {% assign qpinned = qsorted | where: "pinned", true | reverse %}
+    {% assign qunpinned = qsorted | where_exp: "q", "q.pinned != true" %}
+    {% assign qsorted = qpinned | concat: qunpinned %}
     {% for q in qsorted %}
     <a class="case-card quirk-card" href="{{ q.url | relative_url }}">
       <div class="row">
