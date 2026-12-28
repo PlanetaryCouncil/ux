@@ -64,7 +64,15 @@ and *past due*, as if I were late.
 I'm stressed out by this. I'm worried they will cut me off and I will lose the ability to accept
 payments. The error message itself is what causes the stress.
 
-Look at the wording: *"to avoid disruptions to capabilities."* Which capabilities? Disrupted how?
+It isn't only on that settings page, either. There's an orange banner across the top of the
+dashboard:
+
+![An orange banner across the top of the Stripe dashboard: "Action required. We need some information for your account. Provide it to keep capabilities enabled."](/images/037-stripe-action-required-banner.png)
+
+*"Action required. Provide it to keep capabilities enabled."* In other words: or we switch
+something off. It doesn't say what information, which capabilities, or by when.
+
+The status page is no clearer: *"to avoid disruptions to capabilities."* Which capabilities? Disrupted how?
 By what date? The page doesn't say, so I have to imagine it, and what I imagine is my income
 stopping. It isn't a silly fear either. Stripe's own help pages say
 [payouts may be paused](https://support.stripe.com/express/questions/what-does-it-mean-that-my-payouts-are-paused-or-my-payments-are-blocked)
@@ -104,7 +112,7 @@ the real cost here.
    instead.
 
 <div class="todo" markdown="1">
-**What we know and don't.** Both screenshots are from one real account, December 2026. Stripe's
+**What we know and don't.** All three screenshots are from one real account, December 2026. Stripe's
 requirements vary by country and business type, so yours may look different. We haven't confirmed
 whether a "not registered" option appears later in the VAT flow. If it does, the status page
 should say so. The dates in the example wording above are made up.
